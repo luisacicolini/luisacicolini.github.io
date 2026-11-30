@@ -52,7 +52,7 @@ title: "timeline"
   <li>
     <span class="date">oct. 26</span>
     <span class="activity"> Attending LLVM-dev'26 in Santa Clara and presenting our work on CIRCT verification
-      <a href="https://www.youtube.com/watch?v=QJHtkyBSxaQ">talk series</a> </span>
+     </span>
   </li>
   <li>
     <span class="date">sept. 26</span>
