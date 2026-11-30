@@ -23,8 +23,8 @@ export const galleryMeta: Record<string, GalleryMeta> = {
     location: "Udupi/India/May'26",
   },
     "00.JPG": {
-    title: "always there",
-    location: "Rabbi/Italy/May'26",
+    title: ":)",
+    location: "Rabbi/Italy/Sept'26",
   },
   "03.JPG": {
     title: "ಹಲಸಿನ ಹಣ್ಣು",
