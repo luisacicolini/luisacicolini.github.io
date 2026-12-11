@@ -59,5 +59,11 @@ Slowly, as we put more effort into curating our community, we saw people coming 
 
 So when I think about my neighbours in the valley, my primary school friends, my family's friends, I remember I belong there: making that **community** is also my responsibility. 
 
+## Calling people in
 
+There is a final thought that a conversation with another friend prompted
 
+> Communities thrive when they call people in
+
+We can choose to exclude, which usually comes with feeling "superior" compared to those left out, or we can choose to include, which usually comes with making space, leaving some ego behind, and making time to *call people in*.
+Communities choose different trade-offs and surely have their reasons, but this belief resonates with me, and was helpful whenever I reason about what I am doing for the communities around me.
