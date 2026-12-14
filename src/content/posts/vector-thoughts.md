@@ -1,5 +1,5 @@
 ---
-title: "A Vector of Thoughts"
+title: "A Vector of Thoughts 🚂"
 date: 2026-12-11
 ---
 
