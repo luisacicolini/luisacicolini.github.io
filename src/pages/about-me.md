@@ -51,7 +51,7 @@ title: "timeline"
 <ul class="timeline">
   <li>
     <span class="date">oct. 26</span>
-    <span class="activity"> Attending LLVM-dev'26 in Santa Clara and presenting our work on CIRCT verification
+    <span class="activity"> Attending LLVM-dev'26 in Santa Clara and presenting <a href="https://www.youtube.com/watch?v=wH56NuEpyIY">our work</a> on CIRCT verification
      </span>
   </li>
   <li>
