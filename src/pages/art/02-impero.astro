@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pieces } from '../../content/art-pieces.ts';
+
+// Watermarked pictures of src/assets/art/02-impero/ (made by
+// scripts/watermark-gallery.mjs), the same ones the /art automaton shows.
+const piece = pieces.find((p) => p.folder === '02-impero');
+const gallery = piece?.images ?? [];
+---
+
+<BaseLayout title={` · art`}>
+  <div class="simple-page">
+    <header>
+      <a href="/art/" class="back">← back</a>
+    </header>
+
+    <main class="content">
+      <div class="text-wrapper">
+        <p>
+          I was at a second-hand fabric sale organized by an upholsterer when I found this fabric. 
+          I liked it because it's thick, warm, and yet elegant. 
+          However, it also proved a bit delicate to wash and handle. 
+          It is interesting to make clothes out of fabric that was designed with a different use in mind.           
+        </p>
+      </div>
+      <div class="gallery">
+        {gallery.map(({ thumb, full, width, height }, i) => (
+          <a href={full} target="_blank" rel="noopener">
+            <img
+              src={thumb}
+              alt={`impero, photo ${i + 1}`}
+              width={width}
+              height={height}
+              loading="lazy"
+            />
+          </a>
+        ))}
+      </div>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  :global(body) {
+    background-color: #000000;
+    color: #EDF7D2;
+    margin: 0;
+    font-family: monospace;
+  }
+
+  .simple-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .back {
+    color: #8fa57a;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  .content {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 3 / 4;
+    display: block;
+    border-radius: 4px;
+  }
+</style>
